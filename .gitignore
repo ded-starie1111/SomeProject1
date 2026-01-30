@@ -1,0 +1,14 @@
+.venv/
+.idea/
+pycache/
+DLLs/
+Lib/
+Scripts/
+tcl/
+include/
+libs/
+python.exe
+pythonw.exe
+*.dll
+*.log
+*.db
